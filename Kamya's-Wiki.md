@@ -22,6 +22,7 @@ How does someone empower themself in a digital world?
 How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte HS.
 
 * Someone that is empowered, such as students at Del Norte HS, can use the tools provided to us to help others who may not have access to digital spaces and information on the internet. We can hold computer classes for students and teachers at Del Norte. Additionally, we could make free, accessible programs that are easy to use for people that are not empowered.
+
 Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
 
 * Paper or red tape is placing restrictions on technology. There are many such barriers at Del Norte because people are not able to access all the websites and tools they need on the district sponsored wifi. Additionally, the wifi is blocked and chrome books are limited. 
