@@ -3,7 +3,9 @@
 <img width="534" alt="image" src="https://user-images.githubusercontent.com/69766714/154749698-596a464a-a5a8-4a77-b2a9-8c0e0f581d25.png">
 <img width="545" alt="image" src="https://user-images.githubusercontent.com/69766714/154749740-7726c824-331c-4e88-ad87-b24538c39181.png">
 <img width="510" alt="image" src="https://user-images.githubusercontent.com/69766714/154749778-70757ca2-a91c-421a-8b68-ba7864827732.png">
+
 # TPT questions
+
 Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
 * One beneficial effect is being able to connect with the whole world and retrieve relevant data in real time.
 * One negative effect of computing is that data can be stolen from you, especially older senior populations can be targeted.
@@ -18,7 +20,7 @@ Notes/Quizzes/ Quiz corrections: 4.1/4.2/4.3
 https://docs.google.com/document/d/11kCtoMTbq3hvGVmbwa63qPXywEsprfJ7GBl6etr13Vw/edit?usp=sharing
 
 Wire Frame: https://www.canva.com/design/DAE0ppSJdgA/share/preview?token=ndT7_oymDmxza2L_-QvJhQ&role=EDITOR&utm_content=DAE0ppSJdgA&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton
-## College Board Requirements 
+# College Board Requirements 
 
 Program Requirements
 Your program must demonstrate a variety of capabilities and implement several different language features that, when combined, produce a result that cannot easily be accomplished without computing tools and techniques. Your program should draw upon a combination of mathematical and logical concepts, such as use of numbers, variables, mathematical expressions with arithmetic operators, logical and Boolean operators and expressions, decision statements, iteration, and collections.
