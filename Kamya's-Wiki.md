@@ -12,3 +12,28 @@ Come up with three of your own Beneficial and corresponding Harmful Effects of C
 Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
 
 I think they are real because computers give you a reward and trigger the same chemicals that release dopamine. Sometimes games youtube and tv impact my time management skills because they seem more rewarding than doing my homework. 
+
+# Create Task PBL 
+Notes/Quizzes/ Quiz corrections: 4.1/4.2/4.3
+https://docs.google.com/document/d/11kCtoMTbq3hvGVmbwa63qPXywEsprfJ7GBl6etr13Vw/edit?usp=sharing
+
+Wire Frame: https://www.canva.com/design/DAE0ppSJdgA/share/preview?token=ndT7_oymDmxza2L_-QvJhQ&role=EDITOR&utm_content=DAE0ppSJdgA&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton
+## College Board Requirements 
+
+Program Requirements
+Your program must demonstrate a variety of capabilities and implement several different language features that, when combined, produce a result that cannot easily be accomplished without computing tools and techniques. Your program should draw upon a combination of mathematical and logical concepts, such as use of numbers, variables, mathematical expressions with arithmetic operators, logical and Boolean operators and expressions, decision statements, iteration, and collections.
+Your program must demonstrate:
+* Use of several effectively integrated mathematical and logical concepts, from the
+language you are using
+* Implementation of an algorithm that integrates other algorithms and integrates
+mathematical and/or logical concepts
+* Development and use of abstractions to manage the complexity of your program (e.g.,
+procedures; abstractions provided by the programming language; APIs)
+
+# My Idea: Background changer purple color picker with a input message! 
+Code: https://github.com/Tyler929/WalkieTalkies/commit/d0eb3e10d0d09560e39da745955458f8d4aac6b8
+Video: https://drive.google.com/file/d/10f1wcVPyS1uxDAzt6M8J5HzL-qb3gZRM/view?usp=sharing
+ 
+# Implementation 
+Javascript to make into a page/or python terminal code? 
+Commits: https://github.com/Tyler929/WalkieTalkies/commits?author=kamyamah
