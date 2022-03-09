@@ -8,6 +8,7 @@ Come up with three of your own Beneficial and corresponding Harmful Effects of C
 * One beneficial effect is being able to connect with the whole world and retrieve relevant data in real time.
 * One negative effect of computing is that data can be stolen from you, especially older senior populations can be targeted.
 * One positive effect is that we can make new projects and new inventions that can help in surgery and other real world applications 
+
 Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
 
 I think they are real because computers give you a reward and trigger the same chemicals that release dopamine. Sometimes games youtube and tv impact my time management skills because they seem more rewarding than doing my homework. 
