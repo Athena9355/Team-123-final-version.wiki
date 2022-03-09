@@ -7,8 +7,15 @@
 6. music-related (build playlists etc.)
 
 ### Project Description
-Project Description
+Objection:
 
 ### Project Plans/Ideas/Wires
-Project Plans: <br><br>
+Project Plans: The goal of our website is to assist people in reading and enjoying reading. As a result, we plan in integrating a few technicals into our project to achieve our goals. We plan on including the following:
+1. book suggestion generator: the generator will either generate a suggestion randomly or allow the user to use a filter function to find a suggestion
+2. comment forum and rating system: we want to allow the users to leave comments and ratings on the books they read.
+3. music suggestion: we will suggest songs that go with the book if the user enters information on the book (i.e. title, genre, author etc.)
+4. games: we will include a few simple games to allow the user to take a break from reading and relax
+5. calendar system: the calendar system will help the user create a reading plan. The user can enter the date by which they would like to finish a book, the system will create a calendar that displays the chapters that the user need to finish in order to meet the goal.
+
+<br><br>
 [Project Wires](https://docs.google.com/presentation/d/1GZvePaaDDwvUT6jKTT0dNR55OgiK0O5AjFP3gcOOXT8/edit?usp=sharing)
