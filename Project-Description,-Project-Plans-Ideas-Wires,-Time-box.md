@@ -8,6 +8,7 @@
 
 ### Project Description
 Objection: Our project is a great resource for people who love reading. They can come to our website to get book recommendations, learn about different genres of books around the world, and even input books they like. This has a real world help because it can be used in schools and libraries, even regarding Del Norte. 
+
 Sponsor: We will be using Del Norte English teach ----- as our sponsor. We chose this person because she is a good example of the perfect client that we would want to use our project. It is meant for the usage of English classes and we would love to get input from her on what to improve and place on our website. 
 
 ### Project Plans/Ideas/Wires
