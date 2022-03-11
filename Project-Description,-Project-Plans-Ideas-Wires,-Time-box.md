@@ -30,6 +30,7 @@ Project Plans: The goal of our website is to assist people in reading and enjoyi
 | 2  | Content Cell  |
 | 3  | Content Cell  |
 | 4  | Content Cell  |
+| Spring Break  | None. Catch up if behind.  |
 | 5  | Content Cell  |
 | 6  | Content Cell  |
 | 7  | Content Cell  |
