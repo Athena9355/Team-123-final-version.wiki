@@ -25,7 +25,7 @@ Project Plans: The goal of our website is to assist people in reading and enjoyi
 ### Time Box
 | Week  | Goal |
 | ------------- | ------------- |
-| 0  | Content Cell  |
+| 0  | Plan PBL. Create a wire frame and brainstorm technicals to include in the project.  |
 | 1  | Content Cell  |
 | 2  | Content Cell  |
 | 3  | Content Cell  |
