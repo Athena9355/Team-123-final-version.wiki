@@ -36,4 +36,4 @@ Project Plans: The goal of our website is to assist people in reading and enjoyi
 | 8  | Content Cell  |
 | 9  | Content Cell  |
 | 10  | Content Cell  |
-| 11  | Final PBL due. Final test on functions and make sure that they work as intended.  |
+| 11  | Final PBL due. Final test on technicals and make sure that they work as intended.  |
